@@ -1,0 +1,8 @@
+{
+  "name": "Challenge75 - אתגר 75 הימים",
+  "description": "אפליקציית תזונה והרגלים מתקדמת לניהול אתגר 75 הימים עם בינה מלאכותית, מעקב תזונה וקהילה.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
